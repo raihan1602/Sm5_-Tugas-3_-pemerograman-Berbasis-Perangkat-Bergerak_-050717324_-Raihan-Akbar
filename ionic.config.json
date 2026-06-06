@@ -1,0 +1,7 @@
+{
+  "name": "tugasCrypto",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
